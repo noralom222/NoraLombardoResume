@@ -1,6 +1,6 @@
 # Nora Lombardo
 
-<img src="NoraLombardoPicture.png" width="150" align="right" />
+<img src="NoraLombardoPicture.png" width="140" align="right" />
 
 Storrs, CT 06268  
 860-***   
