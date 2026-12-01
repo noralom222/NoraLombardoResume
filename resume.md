@@ -1,6 +1,6 @@
 # Nora Lombardo
 
-![Nora Lombardo]("NoraLombardoPicture.png")
+![Nora Lombardo](NoraLombardoPicture.png)
 
 Storrs, CT 06268  
 860-***   
