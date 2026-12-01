@@ -9,7 +9,7 @@ Storrs, CT 06268
 
 ## Summary
 
-Hi, my name is Nora, and I am currently pursuing a dual degree in Environmental and Natural Resource Economics and Geographic Information Sciences at the University of Connecticut, while beginning my Master of Science in Applied and Resource Economics through UConn's Accelerated Master's Program.
+I am currently pursuing a dual degree in Environmental and Natural Resource Economics and Geographic Information Sciences at the University of Connecticut, while beginning my Master of Science in Applied and Resource Economics through UConn's Accelerated Master's Program.
 My academic interests lie at the intersection of sustainability, economics, and business marketing. I especially enjoy finding creative solutions to real-world business challenges and using market research and economic analysis to develop strategies that are both innovative and practical.
 
 
